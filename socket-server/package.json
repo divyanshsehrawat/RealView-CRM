@@ -1,0 +1,19 @@
+{
+  "name": "realview-socket-server",
+  "version": "1.0.0",
+  "description": "Standalone Socket.io server for RealView CRM real-time features",
+  "main": "server.js",
+  "scripts": {
+    "dev": "ts-node server.ts",
+    "build": "tsc",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
