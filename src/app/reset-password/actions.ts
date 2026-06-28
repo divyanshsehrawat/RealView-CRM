@@ -15,7 +15,7 @@ export async function resetPassword(formData: FormData) {
     return { error: "Password must be at least 8 characters." };
   }
 
-const resetToken = await prisma.passwordResetTokens.findUnique({
+ const resetToken = await prisma.passwordResetToken.findUnique({
     where: { token },
   });
 
@@ -34,7 +34,7 @@ const resetToken = await prisma.passwordResetTokens.findUnique({
       where: { id: resetToken.userId },
       data: { passwordHash },
     }),
-    prisma.passwordResetTokens.update({
+    prisma.passwordResetToken.update({
       where: { id: resetToken.id },
       data: { used: true },
     }),
