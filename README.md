@@ -110,3 +110,4 @@ prisma/
   schema.prisma                      # Full data model
   seed.ts                            # Optional one-time dev seed script
 ```
+# RealView CRM

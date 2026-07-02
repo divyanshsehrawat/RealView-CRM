@@ -117,7 +117,7 @@ export default function LoginPage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full rounded-md border px-3 py-2 text-sm transition-colors"
-                placeholder="jane@acme.com"
+                placeholder="enter gmail"
               />
             </div>
 
